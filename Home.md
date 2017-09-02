@@ -1,3 +1,3 @@
 Welcome to the UserBundle wiki!
 
-This bundle allow to manage [user roles](Role).
+This bundle allow to manage [user roles](Model_Role).

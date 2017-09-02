@@ -60,7 +60,7 @@ $role = $roleFactory->createRole(
 );
 ```
 
-> Note is it possible to create multiples translations by giving array as *long_label* and *description*. In this case, the *locale* option became optional.
+> Note it is possible to create multiples translations by giving array as *long_label* and *description*. In this case, the *locale* option became optional.
 > 
 > ```php
 > $role = $roleFactory->createRole(

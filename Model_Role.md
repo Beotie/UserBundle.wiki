@@ -2,6 +2,22 @@
 
 The beotie role model allow to affect different capabilities to the user. These roles have all a system label to allow the system to perform role matching, human readable label that is automatically translated to allow administrators to select a role to affect to a user, and a translatable description.
 
+| methods | purpose |
+| ------- | ------- |
+| getCreationDate() | Return the instance creation date |
+| getDeletionDate() | Return the instance deletion date |
+| getDescription() | Return the instance translated description |
+| getId() | Return the instance id |
+| getLabel() | Return the instance label |
+| getLastUpdateDate() | Return the instance last update date |
+| getLocale() | Return the instance current locale |
+| getLongLabel() | Return the instance human readable label |
+| setDeletionDate(deletionDate) | Set the deletion date. NULL is allowed to undo a deletion |
+| setDescription(description) | Set the description. |
+| setLabel(label) | Set the label. |
+| setLocale(locale) | Set the locale. |
+| setLongLabel(longLabel) | Set the human readable label. |
+
 #### Basic usage
 
 Role class implements delegate construtor design pattern and cannot be instanciated directly.

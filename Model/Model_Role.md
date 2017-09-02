@@ -90,3 +90,22 @@ $roleBuilder->setLabel('ROLE_USER')
 	
 $role = $roleBuilder->getRole();
 ```
+
+#### Update tracking
+
+The **Role** instance allow update and creation tracking by using automatic tracking.
+
+```PHP
+$role = $roleManager->findById($role->getId());
+
+$role->getCreationDate();
+$role->getLastUpdateDate();
+```
+
+The **RoleManager** also support version tracking.
+
+```PHP
+$role = $roleManager->getVersions($role);
+$roleManager->revert($role, 1);
+$roleManager->save($role);
+```

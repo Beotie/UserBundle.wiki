@@ -4,6 +4,8 @@ The beotie role model allow to affect different capabilities to the user. These 
 
 #### Basic usage
 
+Role class implements delegate construtor design pattern and cannot be instanciated directly.
+
 ##### Using top level manager
 
 The better way to create and manage **Role** instance is to use **RoleManager** instance. This manager is dependent of the role factory and repository.

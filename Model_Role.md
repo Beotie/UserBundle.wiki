@@ -96,7 +96,7 @@ $role = $roleFactory->createRole(
 
 ##### Manually create role instance
 
-To create a **Role** instance manually, a **RoleBuilder** should be used. This builder need to have the **RoleRepository** service as injection to be abble to create the translations.
+To create a **Role** instance manually, a **[RoleBuilder](Model_Builder_RoleBuilder)** should be used. This builder need to have the **RoleRepository** service as injection to be abble to create the translations.
 
 ```PHP
 use Beotie\UserBundle\Model\Builder\RoleBuilder;

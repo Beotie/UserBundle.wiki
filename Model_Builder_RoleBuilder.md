@@ -30,13 +30,14 @@ $roleBuilder->reset();
 
 #### Create your own
 
-The role builder class logic is contained into a **RoleBuilderTrait** that allow horizontal inheritence.
+The role builder class logic is contained into a **RoleBuilderTrait** that allow horizontal inheritence but childs must extends **Role** due to delegated constructor.
 
 ```PHP
-use Beotie\UserBundle\Model\Builder\RoleBuilderTrait;
 use Beotie\UserBundle\Model\Builder\RoleBuilderInterface;
+use Beotie\UserBundle\Model\Builder\RoleBuilderTrait;
+use Beotie\UserBundle\Model\Role;
 
-class MyRoleBuilder implements RoleBuilderInterface
+class MyRoleBuilder extends Role implements RoleBuilderInterface
 {
 	use MyRoleBuilder;
 	

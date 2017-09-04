@@ -88,12 +88,11 @@ $roleBuilder->addSubscriber(new MySubscriber());
 | ON\_SET\_DESCRIPTION | The description to set | The description as args['description'], The translation locale as args['locale'] | The role builder instance |
 | ON\_SET\_LOCALE | The locale to set | The locale as args['locale'] | The role builder instance |
 | ON\_GET\_ROLE | The role to return | none | The role builder instance |
-| ON\_RESET | The role role builder instance | none | The role builder instance |
-| ON\_RESET\_LABEL | The role role builder instance | none | The role builder instance |
-| ON\_RESET\_LONG\_LABEL | The role role builder instance | none | The role builder instance |
-| ON\_RESET\_DESCRIPTION | The role role builder instance | none | The role builder instance |
-| ON\_RESET\_LABEL | The role role builder instance | none | The role builder instance |
-| ON\_RESET\_LOCALE | The role role builder instance | none | The role builder instance |
+| ON\_RESET | The role builder instance | none | The role builder instance |
+| ON\_RESET\_LABEL | The role builder instance | none | The role builder instance |
+| ON\_RESET\_LONG\_LABEL | The role builder instance | none | The role builder instance |
+| ON\_RESET\_DESCRIPTION | The role builder instance | none | The role builder instance |
+| ON\_RESET\_LOCALE | The role builder instance | none | The role builder instance |
 
 > The EventDrivenRoleBuilder extends `Symfony\Component\EventDispatcher\EventDispatcher`, so you can use each of it methods.
 

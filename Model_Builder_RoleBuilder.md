@@ -4,12 +4,12 @@ The role builder aim to offer low level interface to create **[Role](Model_Role)
 
 #### Basic usage
 
-The role builder need the **RoleRepository** to be able to manage multiple translations.
+The role builder need the **RoleManager** to be able to manage multiple translations.
 
 ```PHP
 use Beotie\UserBundle\Model\Builder\RoleBuilder;
 
-$roleBuilder = new RoleBuilder($roleRepository);
+$roleBuilder = new RoleBuilder($RoleManager);
 
 $roleBuilder->setLabel('ROLE_USER')
 	->setLongLabel('Base role', 'en_en')
@@ -64,7 +64,7 @@ The role builder have **LoggableRoleBuilder** child to allow debbuging logging f
 use Beotie\UserBundle\Model\Builder\LoggableRoleBuilder;
 use Beotie\UserBundle\Model\Builder\RoleBuilder;
 
-$roleBuilder = new LoggableRoleBuilder(new RoleBuilder($roleRepository));
+$roleBuilder = new LoggableRoleBuilder(new RoleBuilder($RoleManager));
 ```
 
 For easy extension purpose, the role builder also have **EventDrivenRoleBuilder** that allow to attach subscriber and listener to the role builder events.
@@ -73,7 +73,7 @@ For easy extension purpose, the role builder also have **EventDrivenRoleBuilder*
 use Beotie\UserBundle\Model\Builder\EventDrivenRoleBuilder;
 use Beotie\UserBundle\Model\Builder\RoleBuilder;
 
-$roleBuilder = new EventDrivenRoleBuilder(new RoleBuilder($roleRepository));
+$roleBuilder = new EventDrivenRoleBuilder(new RoleBuilder($RoleManager));
 
 $roleBuilder->addListener(EventDrivenRoleBuilder::ON_SET_LABEL, [new MyListener(), 'onSetLabel']);
 $roleBuilder->addSubscriber(new MySubscriber());
@@ -106,7 +106,7 @@ use Beotie\UserBundle\Model\Builder\RoleBuilder;
 $roleBuilder = new LoggableRoleBuilder(
 	new EventDrivenRoleBuilder(
 		new RoleBuilder(
-			$roleRepository
+			$RoleManager
 		)
 	)
 );

@@ -29,5 +29,5 @@ $roleRepository->translate($role, 'longLabel', 'fr_fr', 'Role utilisateur')
 $roles = $roleRepository->withDeleted()->findAll();
 ```
 
-> The RoleRepository act as UnsafeRoleRepository decorator. Both have the same methods.
+> The RoleRepository act as UnsafeRoleRepository. Both have the same methods.
 > The UnsafeRoleRepository implements Doctrine\Common\Persistence\ObjectRepository and Beotie\UserBundle\Model\Repository\RoleRepositoryInterface. 
